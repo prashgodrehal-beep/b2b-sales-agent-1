@@ -1,0 +1,63 @@
+{
+  "account_id": "",
+  "company_name": "Signaltron Systems Pvt. Ltd.",
+  "qualification": { "status": "INVESTIGATE", "score": 52, "confidence": 45 },
+  "score_components": { "icp_fit": 12, "problem_relevance": 14, "timing_trigger": 9, "stakeholder_access": 8, "buying_intent": 4, "commercial_potential": 5 },
+  "verified_facts": [
+    "Signaltron Systems Pvt. Ltd. is incorporated in Bangalore, Karnataka, India — within LeadSoc's target geography.",
+    "The company operates in Telecom Equipment Manufacturing / Semiconductor Systems, building indigenous 4G/5G RAN products.",
+    "Company headcount is estimated at 30–43 employees across multiple sources (ZoomInfo, Naukri, LinkedIn) as of 2025.",
+    "Indian Army inducted Signaltron's indigenous chip-based 4G base station (Sahyadri) in June 2024, as reported by Economic Times and CEO Insights India.",
+    "Signaltron received TEC type certification for the Sahyadri base station, confirmed via company website and government communications.",
+    "Signaltron's careers page lists active open roles for System Hardware Design Engineers (Digital/FPGA, RF), Mechanical Engineers, and BSP/Embedded Linux Engineers requiring 3–8 years of experience.",
+    "Naukri.com listed 4 active job openings at Signaltron as of August–September 2025.",
+    "Signaltron participated at MWC 2026 (Barcelona) and IMC 2025, confirmed via company website homepage.",
+    "Himamshu Gopalakrishna Khasnis is identified as Founder & Director of Signaltron Systems and CEO of Signalchip Innovations, confirmed via MCA records and Signalchip leadership page.",
+    "Rajesh Hargovind Mundhada and Navaneethan Jai Anand are listed as Directors per MCA/Tofler/ZaubaCorp records.",
+    "The lead source is a LinkedIn outreach reply — minimal but real engagement has occurred.",
+    "Signaltron's product portfolio spans 4G LTE, 5G NiB, 5G ORU, 5G-NR DU, Massive MIMO, SDR radio, optical transceivers, and an AI-powered 5G drone — confirmed via company website.",
+    "Paid-up capital is reported as ₹1.24L — consistent with early-stage startup profile.",
+    "Tracxn reported INR 0 revenue for FY2022; Tofler shows INR 1Cr–100Cr range for FY2023 (wide band, unconfirmed precise figure)."
+  ],
+  "assumptions": [
+    "The open engineering roles are growth/demand-driven hires tied to new government contracts and product scaling — not solely replacement hires. This assumption drives the problem-relevance score and has not been validated with the prospect.",
+    "Signaltron's revenue has grown from the FY2022 zero baseline, but has likely not reached ₹25Cr given its early-stage profile, small headcount, and government-channel-only sales footprint as of available data.",
+    "Signalchip (the sister/parent semiconductor company) provides chip supply only and does not extend system-level engineering support to Signaltron, leaving system integration, BSP, and RF work as Signaltron's own responsibility.",
+    "The LinkedIn outreach reply represents a real contact interaction and not an automated or out-of-context response.",
+    "No external engineering services partners are currently contracted by Signaltron — this is unverified and could significantly change the opportunity picture."
+  ],
+  "unknowns": [
+    "Actual revenue for FY2024 and FY2025 — cannot confirm whether Signaltron meets LeadSoc's ₹25Cr+ revenue band requirement. This is the single most critical unknown for qualification.",
+    "Whether the LinkedIn reply came from Himamshu Khasnis or another contact, and what level of interest was expressed.",
+    "Precise engineering headcount by function (hardware vs. embedded software vs. mechanical) — only total headcount estimates (30–43) available, making bandwidth gap severity difficult to assess.",
+    "Whether Signaltron has existing engineering services or design support partners — if yes, the displacement challenge changes the sales approach.",
+    "Depth of engineering resource sharing or support between Signalchip and Signaltron given shared directors and co-location.",
+    "Identity, role, and contact details of engineering heads below director level (e.g., Head of Hardware Engineering, BSP/Software Lead) — these are the highest-relevance buyer personas and none are publicly named.",
+    "Estimated value of any engineering services engagement — no deal size estimate has been provided or can be reasonably inferred at this stage.",
+    "Whether Signaltron has received PLI scheme funding or government grants that would materially affect their engineering investment capacity.",
+    "Scale and pipeline of current/upcoming government and enterprise 5G contracts that would drive engineering demand."
+  ],
+  "qualification_risks": [
+    "REVENUE BAND RISK (HIGH): Signaltron is most likely below LeadSoc's ₹25Cr minimum revenue threshold. FY2022 revenue was zero; FY2023 is in the ₹1Cr–100Cr range (unresolved). This is a formal ICP disqualifier if unresolved. Must be validated before meaningful sales investment.",
+    "COMPANY SIZE / BUDGET RISK (HIGH): A 30–43 person startup, even one with government contracts, may have constrained engineering services budget. The minimum opportunity size of ₹50L may be difficult to achieve or sustain.",
+    "INDUSTRY FIT RISK (MEDIUM): Signaltron is in Telecom Equipment / Deep-Tech, which is adjacent to but not squarely within LeadSoc's stated target verticals (Industrial Manufacturing, Engineering, Automotive OEM). This is a partial fit, not a core ICP match.",
+    "BUYING INTENT RISK (MEDIUM-HIGH): The only engagement evidence is a LinkedIn outreach reply — this is outbound-sourced with no confirmed inbound interest, stated need, or budget signal. The company may be politely responsive without being a real buyer.",
+    "STAKEHOLDER DEPTH RISK (MEDIUM): Only directors are publicly identified. Engineering heads — the highest-relevance personas — are unknown. Himamshu Khasnis spans two companies (Signaltron + Signalchip), limiting his available bandwidth for vendor engagement.",
+    "SIGNALCHIP DEPENDENCY RISK (MEDIUM): The shared director relationship and possible engineering overlap between Signalchip and Signaltron is unresolved. If Signalchip provides de facto engineering support, the problem gap may be smaller than the hiring signals suggest.",
+    "SMALL-TEAM SALES CYCLE RISK (LOW-MEDIUM): Startups with tight engineering budgets often have longer, less formal procurement cycles and may deprioritize external services in favor of hiring — making time-to-close and deal predictability uncertain."
+  ],
+  "questions_to_validate": [
+    "What is Signaltron's current annual revenue run rate, and has that changed materially with the Army and BSNL contracts in FY2024-25? (Critical — revenue band qualification)",
+    "How many active engineering product tracks are running in parallel right now (4G, 5G, Massive MIMO, SDR, drone), and how is the team structured across hardware, embedded software, and mechanical domains? (Validates bandwidth gap hypothesis)",
+    "How are you currently managing the open FPGA/hardware and BSP roles — what's the hiring timeline, and is it affecting any delivery commitments? (Validates urgency and confirms whether external support is being considered)",
+    "Do you currently work with any external engineering services or design support partners, or is all development fully in-house? (Removes competitive/displacement unknown and clarifies services openness)",
+    "How is the engineering work divided between Signalchip and Signaltron — does Signalchip provide any system-level or embedded software support beyond the chip itself? (Clarifies actual engineering resource gap)",
+    "What does the next 12 months look like from a contract pipeline and product delivery perspective — are you expecting to scale volume production, add new frequency bands, or deliver new 5G product variants? (Sizes the opportunity and confirms scale-up timing)",
+    "What budget envelope do you typically work with for engineering support or specialized contractor engagements? (Validates minimum ₹50L deal size feasibility)"
+  ],
+  "recommended_next_action": "Conduct a focused 20-minute discovery call with Himamshu Khasnis (Founder & Director) — the LinkedIn reply has opened the door. The sole objective of the first call is to resolve the two binary qualification blockers: (1) revenue band — confirm whether Signaltron is at or approaching ₹25Cr in FY2024-25 given Army/BSNL contracts, and (2) services openness — confirm whether they use or are open to external engineering partners. If both resolve positively, escalate to QUALIFIED and engage engineering-head-level contacts for a technical discovery. If revenue is confirmed below ₹25Cr with no near-term trajectory to threshold, move to NURTURE with a 6-month revisit trigger tied to their next funding or contract milestone. Frame the outreach around their Army induction milestone and open FPGA/BSP roles — not around LeadSoc's capabilities.",
+  "human_review": {
+    "required": true,
+    "reason": "Two compounding conditions warrant human review: (1) Qualification confidence is low (45/100) driven primarily by an unresolved revenue band risk that is a formal ICP disqualifier — Signaltron is most likely below the ₹25Cr threshold, but FY2024-25 government contract revenue could have changed this materially and is unverified. (2) Despite the qualification uncertainty, the technical problem-solution alignment between Signaltron's engineering needs (FPGA, BSP, RF, embedded) and LeadSoc's capabilities is unusually strong — this is a company where the 'right problem' signal is high even if the commercial profile is uncertain. A human reviewer should decide whether to invest discovery-call effort given the revenue risk, or set a nurture condition instead."
+  }
+}

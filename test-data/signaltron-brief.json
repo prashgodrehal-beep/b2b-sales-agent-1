@@ -1,0 +1,107 @@
+{
+  "account_id": "",
+  "company_name": "Signaltron Systems Pvt. Ltd.",
+  "company_snapshot": {
+    "industry": "Telecom Equipment Manufacturing / Deep-Tech / Semiconductor Systems",
+    "size": "30–43 employees (various sources, May 2025); small startup; revenue band unclear but likely pre-₹25Cr based on paid-up capital and early-stage profile",
+    "headquarters": "Bangalore, Karnataka, India (OMBR Layout, Banaswadi / RMV 2nd Stage)",
+    "locations": ["Bangalore, Karnataka, India"],
+    "products": [
+      "Sahyadri LTE 4G Base Station (Network-in-a-Box, Micro, Small Cell, Macro)",
+      "5G Network-in-a-Box",
+      "5G O-RAN Remote Radio Unit (ORU)",
+      "5G-NR Distributed Unit (DU)",
+      "Massive MIMO 5G (32T32R)",
+      "LTE BBU",
+      "4G Remote Radio Head",
+      "GURU-E221 Generic Universal SDR Radio Unit",
+      "QSFP28-LR4 100G Optical Transceiver",
+      "5G Drone (AI-powered, autonomous)"
+    ],
+    "markets": [
+      "Defense (Indian Army)",
+      "Government / Public Sector (BSNL rural deployments, GeM procurement)",
+      "Telecom Operators (public and private networks)",
+      "Private 5G enterprise deployments"
+    ],
+    "capabilities": [
+      "End-to-end indigenous chip-based RAN system design",
+      "Hardware design: FPGA/ASIC, RF, PCB, mechanical enclosures",
+      "Embedded software: BSP, Boot ROM, RTOS, Linux device drivers",
+      "O-RAN compliant system integration",
+      "5G/4G/NavIC chipset integration using Signalchip 'Agumbe' SoCs",
+      "TEC-certified product development",
+      "System bring-up and field deployment"
+    ]
+  },
+  "research_relevance": {
+    "score": 62,
+    "band": "MEDIUM",
+    "components": { "company_fit": 16, "problem_relevance": 20, "trigger_strength": 14, "stakeholder_visibility": 7, "evidence_quality": 5 }
+  },
+  "research_confidence": { "score": 60, "band": "MEDIUM" },
+  "signals": [
+    { "signal": "Active hiring for FPGA/ASIC Hardware, RF, Embedded BSP, and Mechanical Engineers", "evidence": "Signaltron's careers page lists open roles for System Hardware Design Engineers (Digital & RF), Mechanical Engineers, and BSP Engineers — all requiring 1–8 years of experience in complex wireless/embedded systems.", "date": "2025 (page active as of Aug 2026 research)", "source": "https://www.signaltron.com/careers.html", "sales_relevance": "HIGH" },
+    { "signal": "Indian Army induction of Signaltron's indigenous 4G base station — first-ever milestone", "evidence": "Economic Times (June 2024) reported Indian Army inducted its first indigenous chip-based 4G mobile base station from Signaltron, procured via Government e-Marketplace (GeM).", "date": "June–July 2024", "source": "https://www.ceoinsightsindia.com/news/indian-army-inducts-first-indigenous-chipbased-4g-base-stations-from-signaltron-nwid-17999.html", "sales_relevance": "HIGH" },
+    { "signal": "Participated at MWC 2026 (Barcelona) and IMC 2025 — sustained global expansion trajectory", "evidence": "Signaltron's own website homepage lists @MWC-2026 and @IMC-2025 as recent events attended, indicating continued international commercial push.", "date": "2025–2026", "source": "https://www.signaltron.com/", "sales_relevance": "MEDIUM" },
+    { "signal": "TEC certification received for Sahyadri Base Station — signals intent to scale domestic sales", "evidence": "Signaltron's website and government officials' public communications confirmed TEC type certification for the Sahyadri basestation — clearing standards and quality tests required for Indian telecom deployments.", "date": "2023–2024", "source": "https://www.signaltron.com/", "sales_relevance": "MEDIUM" },
+    { "signal": "ZoomInfo flagged Signaltron as actively hiring new employees", "evidence": "ZoomInfo noted that Signaltron is expanding and recently hired new employees, suggesting headcount growth alongside product scaling.", "date": "2024–2025", "source": "https://www.zoominfo.com/c/signaltron-inc/77037944", "sales_relevance": "MEDIUM" },
+    { "signal": "Naukri lists 4 open positions as of September 2025", "evidence": "Naukri.com lists 4 active job openings at Signaltron Systems as of the research date, corroborating active hiring.", "date": "August–September 2025", "source": "https://www.naukri.com/signaltron-systems-jobs-careers-123911121", "sales_relevance": "MEDIUM" }
+  ],
+  "hypotheses": [
+    { "hypothesis": "Signaltron faces a persistent engineering bandwidth gap across FPGA, RF, and embedded software domains as it scales product lines from prototype to production.", "evidence": "Careers page lists open roles for Digital HW engineers (FPGA/ASIC), RF HW engineers, and BSP/embedded Linux engineers requiring 3–8 years of experience. The company has ~30–43 employees and is simultaneously managing 4G, 5G, SDR, optics, and drone product lines.", "interpretation": "A small team managing this breadth of hardware and software complexity, combined with new government contracts (Army, BSNL), likely creates acute delivery pressure. This is a textbook LeadSoc scenario — lack of expert staff for urgent delivery needs.", "assumption": "The open roles are not just replacement hires but reflect growth demand tied to new contracts and product scaling.", "confidence": "HIGH", "validate_by_asking": "How is your current engineering team structured across hardware and software? Are there projects where you're bottlenecked on specialized talent like FPGA design or embedded BSP?" },
+    { "hypothesis": "Signaltron may need VLSI/chip integration and embedded systems support as it expands its Sahyadri product range toward 5G and Massive MIMO variants.", "evidence": "Product portfolio includes 5G ORU, 5G NiB, 5G-NR DU, and Massive MIMO — all requiring deep FPGA/ASIC and embedded software co-design. Signalchip's 'Agumbe' chip is the underlying silicon; Signaltron builds the system layer on top.", "interpretation": "As Signaltron transitions from army/government pilots to broader commercial deployments, the engineering complexity of porting RAN software to new hardware configurations and O-RAN compliance would benefit from external specialized support.", "assumption": "Signaltron is building the full stack in-house with a small team. External engineering help has not already been contracted.", "confidence": "MEDIUM", "validate_by_asking": "How do you handle the software stack development for your 5G DU and O-RAN integration? Is this fully in-house or do you work with partners?" },
+    { "hypothesis": "Signaltron may be under revenue-band threshold for LeadSoc's typical target (₹25Cr+), making it a qualification risk.", "evidence": "Tofler reports operating revenue in the INR 1Cr–100Cr range for FY2023. Paid-up capital is only ₹1.24L. The company was incorporated in 2019 and is still early-stage, primarily selling to government channels. Tracxn reported INR 0 revenue for FY2022.", "interpretation": "The company may be below the ₹25Cr revenue threshold, though FY2023 data suggests it has begun generating revenue. Government contracts (Army, BSNL) may have materially changed the revenue picture in FY2024–25.", "assumption": "Revenue has not grown significantly since FY2023 filings. This needs verification.", "confidence": "MEDIUM", "validate_by_asking": "What is your current annual revenue run rate? Are you scaling toward more government and commercial contracts this year?" },
+    { "hypothesis": "The relationship with Signalchip (sister/parent company) may determine whether Signaltron has design support covered — but the system-level engineering (BSP, integration, mechanical, RF) likely remains their own responsibility.", "evidence": "Signalchip is a separate fabless semiconductor company developing the underlying SoCs. Signaltron builds RAN systems on top of those chips. Directors overlap (Himamshu Khasnis is Director at both). Signaltron's job listings cover full system design, not chip design.", "interpretation": "Signaltron's engineering needs are at the system integration and embedded software layer — exactly where LeadSoc offers value — rather than at the chip design layer, which is Signalchip's domain.", "assumption": "Signalchip does not provide system engineering support to Signaltron beyond chip supply.", "confidence": "MEDIUM", "validate_by_asking": "How is the engineering work divided between Signalchip and Signaltron? Do you manage all system-level BSP, RF, and hardware integration internally?" }
+  ],
+  "stakeholders": {
+    "verified_people": [
+      { "name": "Himamshu Gopalakrishna Khasnis", "role": "Founder & Director, Signaltron Systems; CEO, Signalchip Innovations", "source": "Tofler MCA records, CEO Insights India, Signalchip leadership page" },
+      { "name": "Rajesh Hargovind Mundhada", "role": "Director, Signaltron Systems", "source": "Tofler / ZaubaCorp MCA records" },
+      { "name": "Navaneethan Jai Anand", "role": "Nominee Director, Signaltron Systems", "source": "Tofler / ZaubaCorp MCA records" }
+    ],
+    "likely_personas": [
+      { "role": "Head of Hardware Engineering / System Design Lead", "relevance": "HIGH", "likely_concern": "Delivering hardware across FPGA, RF, and mechanical domains simultaneously with a small team; managing product release timelines for government contracts." },
+      { "role": "Head of Embedded Software / BSP Lead", "relevance": "HIGH", "likely_concern": "Building and maintaining BSP, boot firmware, Linux drivers for multiple SoC platforms and product configurations with limited software headcount." },
+      { "role": "Founder / CEO (Himamshu Khasnis)", "relevance": "HIGH", "likely_concern": "Scaling engineering delivery to match growing government and commercial contracts; managing team bandwidth across 4G, 5G, SDR, and drone product lines simultaneously." }
+    ]
+  },
+  "conversation_angles": [
+    "Signaltron's job listings indicate open seats in FPGA/ASIC hardware, RF, embedded BSP — these are long-hire cycles. LeadSoc can offer immediate, expert bandwidth on contract while permanent hiring takes 3–6 months.",
+    "With Army induction complete and BSNL rural deployments live, Signaltron is likely under pressure to deliver more units and new product variants — this is a moment of scale, not just R&D, which is where engineering support matters most.",
+    "Signaltron has 5G ORU, 5G-NR DU, Massive MIMO, and a 5G drone in its portfolio. The breadth implies parallel engineering tracks. A 30–43 person team cannot run all these simultaneously at pace — there is a natural fit for external engineering partners.",
+    "LeadSoc's embedded systems and VLSI capabilities directly map to Signaltron's BSP, firmware, and hardware integration needs. The conversation is not about outsourcing — it's about adding skilled engineering depth to an already competent team.",
+    "Signaltron attended MWC 2026 and IMC 2025 — they are in commercial scale mode. Positioning LeadSoc as a scale-up partner (not a generic vendor) during this growth phase is strategically well-timed."
+  ],
+  "discovery_questions": [
+    "You have roles open for FPGA hardware and BSP engineers — what's your current timeline pressure on getting those positions filled, and how is it impacting delivery?",
+    "How many active product variants are in parallel development right now — 4G, 5G, Massive MIMO, SDR, drone? How do you prioritize engineering bandwidth across these?",
+    "Now that the Army contract is live and BSNL rural deployments are underway, what's the next scale milestone you're working toward — volume production, new contracts, or new product lines?",
+    "Where does your team feel the most stretched today — hardware design, embedded software, or system integration and testing?",
+    "How do you currently handle surge capacity on critical programs — do you bring in contractors, or do you rely entirely on the internal team?",
+    "What does your 5G product roadmap look like for the next 12 months — are there new frequency bands, new form factors, or O-RAN compliance certifications in scope?"
+  ],
+  "unknowns": [
+    "Actual revenue for FY2024 and FY2025 — cannot confirm whether Signaltron meets LeadSoc's ₹25Cr+ target band. FY2023 data shows INR 1Cr–100Cr range; FY2022 was zero revenue.",
+    "Precise engineering headcount by function (hardware vs. software vs. mechanical) — only total headcount estimates (30–43) are available.",
+    "Whether Signaltron has existing engineering services partners or outsourced design support arrangements.",
+    "Depth of dependency on Signalchip for engineering resources — the two companies share directors and may share engineering staff.",
+    "Commercial pipeline size — number and scale of government/enterprise 5G contracts won or in procurement.",
+    "Identity and contact details of engineering heads below director level — only three directors are publicly named.",
+    "Whether Signaltron is funded by external investors or is bootstrapped — paid-up capital is very small (₹1.24L), but operational revenue and grants (PLI, government schemes) may be material."
+  ],
+  "recommended_next_action": "Reach out to Himamshu Khasnis (Founder & Director) via LinkedIn with a tight, context-aware message that references Signaltron's Army induction milestone and their open FPGA/BSP engineering roles as conversation openers. Position LeadSoc as an engineering scale-up partner for indigenous 5G/4G product companies — not a generic IT vendor. Before outreach, confirm revenue qualification by referencing FY2024/25 filings or asking directly in discovery. Priority: MEDIUM — strong problem fit and signals, but revenue band and small team size create qualification uncertainty. Qualify revenue and team structure in the first call.",
+  "sources": [
+    "https://www.signaltron.com/", "https://www.signaltron.com/products.html", "https://www.signaltron.com/careers.html",
+    "https://www.zoominfo.com/c/signaltron-inc/77037944", "https://www.datanyze.com/companies/signaltron/77037944",
+    "https://www.tofler.in/signaltron-systems-private-limited/company/U31900KA2019PTC128760",
+    "https://tracxn.com/d/legal-entities/india/signaltron-systems-private-limited/__X7Q2xKagvef-AOx1eh1POaKu2ZdTy8OBEsOi7-rSS2o",
+    "https://www.zaubacorp.com/company/SIGNALTRON-SYSTEMS-PRIVATE-LIMITED/U31900KA2019PTC128760",
+    "https://in.linkedin.com/company/signaltron",
+    "https://www.ceoinsightsindia.com/news/indian-army-inducts-first-indigenous-chipbased-4g-base-stations-from-signaltron-nwid-17999.html",
+    "https://bharatnet.in/indian-army-introduces-first-indigenous-4g-base-station-by-signaltron/",
+    "https://www.signalchip.com/infocenter/", "https://www.signalchip.com/leadership-team/",
+    "https://www.thecompanycheck.com/company/signaltron-systems-private-limited/U31900KA2019PTC128760",
+    "https://www.naukri.com/signaltron-systems-jobs-careers-123911121"
+  ]
+}
